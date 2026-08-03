@@ -1,28 +1,4 @@
-""""
-import mysql.connector as mysql
 
-
-mycon=mysql.connect(host="localhost",user="root",password="sarvesh@2008",database="flight")
-cursor=mycon.cursor()
-#PASSENGER ADD
-name=input("enter your  name")
-age=input("enter your age")
-addval1=(name,age)
-add_passenger="insert into passenger values(%s,%s)"
-cursor.executemany(add_passenger,addval1)
-
-#FLIGHT ADD
-fno=input("Enter Flight No:")
-fname=input("Enter Flight Name:")
-capacity=int(input("Enter Flight Capacity:"))
-dep=input("Enter Flight Dep:")
-arrival=input("Enter Flight Arrival:")
-price=input("Enter Flight Price:")
-addval=(fno,fname,capacity,dep,arrival,price)
-add_flight="insert into flight values(%s,%s,%s,%s,%s,%s)"
-cursor.execute(add_flight,addval)
-mycon.commit()
-"""
 import sys
 from PyQt5.QtGui import QFont
 from PyQt5.QtGui import QIcon
@@ -40,7 +16,7 @@ try:
         host="localhost",
 
         user="root",
-        password="sarvesh@2008",
+        password="YOUR_PASSWORD",
         database="flight",
         connection_timeout=5,
         use_pure=True
