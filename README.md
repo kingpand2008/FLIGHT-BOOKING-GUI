@@ -1,6 +1,8 @@
 # FLIGHT-BOOKING-GUI
 Flight booking system using Python ---->Graphical User Interface
 
+A Flight Booking System integrated with the passenger database using SQL , also comprises with generation of BOARDING PASS
+
 
 Before running the project:
 
