@@ -1,17 +1,41 @@
-# FLIGHT-BOOKING-GUI
-Flight booking system using Python ---->Graphical User Interface
+# ✈️ Flight Booking System GUI
 
-A Flight Booking System integrated with the passenger database using SQL , also comprises with generation of BOARDING PASS
+A desktop-based Flight Booking System built using Python and PyQt5, integrated with MySQL for storing passenger and booking information.
 
+## Features
 
-Before running the project:
+- Flight booking interface
+- Passenger information management
+- MySQL database integration
+- Boarding pass generation
+- Graphical User Interface using PyQt5
 
-1. Install MySQL Server.
+## Technologies Used
 
-2. Create a database named flight.
+- Python
+- PyQt5
+- MySQL
+- MySQL Connector
 
-3. Import SQL_DATABASE.sql
+## Development Duration
 
-4. Open main.py and enter your own MySQL username and password.
+4 days
 
-5. Run: python main.py
+## Screenshots
+
+### Main Interface
+![Flight Booking System](FB_system1.png)
+
+### Booking Interface
+![Booking Interface](FB_system2.png)
+
+### Boarding Pass
+![Boarding Pass](FB_system3.png)
+
+## Setup
+
+1. Install Python.
+2. Install MySQL Server.
+3. Install the required Python packages.
+4. Configure the MySQL database using `SQL_SETUP.sql`.
+5. Run the Python application.
